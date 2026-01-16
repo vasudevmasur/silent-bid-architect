@@ -1,0 +1,67 @@
+# Environment & Secrets
+.env
+.env.local
+.env.production
+*.env
+
+# Python
+venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Outputs
+outputs/
+*.docx
+*.pdf
+*.doc
+
+# Logs
+*.log
+pipeline.log
+csv_updater.log
+
+# CSV Data (contains potentially sensitive RFP data)
+docs/ContractOpportunitiesFullCSV.csv
+docs/*.csv
+data/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+_ul
+_ul-*
+tmp/
+temp/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Local backups with secrets
+docs/LAUNCH_CHECKLIST_LOCAL_BACKUP.md
+*_LOCAL_BACKUP*
+
+# Claude Code local settings
+.claude/settings.local.json
